@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Professional Profile | CareerBridge</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+<div class="profile-setup-container">
+
+    <div class="profile-header">
+
+        <div>
+
+            <div class="brand">
+                CAREER<span>BRIDGE</span>
+            </div>
+
+            <h1>Build Your Professional Profile</h1>
+
+            <p>
+                Help us understand your qualifications and career goals.
+            </p>
+
+        </div>
+
+        <button
+            class="logout-btn"
+            onclick="logout()">
+
+            Logout
+
+        </button>
+
+    </div>
+
+
+    <form id="profileForm">
+
+
+        <section class="profile-section">
+
+            <div class="section-title">
+
+                <div class="section-number">01</div>
+
+                <div>
+
+                    <h2>Education</h2>
+
+                    <p>Your academic qualifications</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="two-column">
+
+                <div class="input-group">
+
+                    <label>Highest Qualification</label>
+
+                    <select id="qualification" required>
+
+                        <option value="">
+                            Select qualification
+                        </option>
+
+                        <option>B.Tech</option>
+                        <option>B.E</option>
+                        <option>B.Sc</option>
+                        <option>BCA</option>
+                        <option>MCA</option>
+                        <option>M.Tech</option>
+                        <option>MBA</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Specialization</label>
+
+                    <input
+                        type="text"
+                        id="specialization"
+                        placeholder="Computer Science"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>College / University</label>
+
+                    <input
+                        type="text"
+                        id="college"
+                        placeholder="College name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Graduation Year</label>
+
+                    <input
+                        type="number"
+                        id="graduationYear"
+                        placeholder="2027"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>CGPA / Percentage</label>
+
+                    <input
+                        type="text"
+                        id="cgpa"
+                        placeholder="8.5 CGPA"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="profile-section">
+
+            <div class="section-title">
+
+                <div class="section-number">02</div>
+
+                <div>
+
+                    <h2>Technical Skills</h2>
+
+                    <p>Tell recruiters what you can do</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Programming Languages
+                </label>
+
+                <input
+                    type="text"
+                    id="programmingLanguages"
+                    placeholder="Java, Python, JavaScript, C"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Technologies & Frameworks
+                </label>
+
+                <input
+                    type="text"
+                    id="technologies"
+                    placeholder="React, Node.js, Flutter, MongoDB"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Tools & Platforms
+                </label>
+
+                <input
+                    type="text"
+                    id="tools"
+                    placeholder="Git, GitHub, VS Code, Docker"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Other Relevant Skills
+                </label>
+
+                <textarea
+                    id="otherSkills"
+                    rows="4"
+                    placeholder="AI, Machine Learning, Data Analysis..."
+                ></textarea>
+
+            </div>
+
+        </section>
+
+
+        <section class="profile-section">
+
+            <div class="section-title">
+
+                <div class="section-number">03</div>
+
+                <div>
+
+                    <h2>Experience</h2>
+
+                    <p>Professional and project experience</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="two-column">
+
+                <div class="input-group">
+
+                    <label>Experience Level</label>
+
+                    <select id="experience">
+
+                        <option>Fresher</option>
+
+                        <option>Less than 1 year</option>
+
+                        <option>1 - 2 years</option>
+
+                        <option>2 - 5 years</option>
+
+                        <option>5+ years</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Preferred Job Role</label>
+
+                    <input
+                        type="text"
+                        id="preferredRole"
+                        placeholder="Software Developer"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Projects</label>
+
+                <textarea
+                    id="projects"
+                    rows="5"
+                    placeholder="Describe your important academic or personal projects..."
+                ></textarea>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Internship Experience</label>
+
+                <textarea
+                    id="internship"
+                    rows="4"
+                    placeholder="Company, role and responsibilities..."
+                ></textarea>
+
+            </div>
+
+        </section>
+
+
+        <section class="profile-section">
+
+            <div class="section-title">
+
+                <div class="section-number">04</div>
+
+                <div>
+
+                    <h2>Career Preferences</h2>
+
+                    <p>Tell us what you're looking for</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="two-column">
+
+                <div class="input-group">
+
+                    <label>Preferred Location</label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Hyderabad / Remote"
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Expected Salary</label>
+
+                    <input
+                        type="text"
+                        id="expectedSalary"
+                        placeholder="6 LPA"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Preferred Job Type</label>
+
+                <select id="jobType">
+
+                    <option>Full Time</option>
+                    <option>Internship</option>
+                    <option>Work From Home</option>
+                    <option>Hybrid</option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <div class="profile-actions">
+
+            <button
+                type="submit"
+                class="primary-btn">
+
+                Save Profile & Continue
+
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+
+<script src="js/profile.js"></script>
+<script src="js/common.js"></script>
+
+</body>
+</html>

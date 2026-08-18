@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Applications | CareerBridge</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+<div class="app-layout">
+
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            CAREER<span>BRIDGE</span>
+        </div>
+
+
+        <nav>
+
+            <a href="dashboard.html"
+               class="nav-item">
+                Dashboard
+            </a>
+
+            <a href="jobs.html"
+               class="nav-item">
+                Find Jobs
+            </a>
+
+            <a href="saved-jobs.html"
+               class="nav-item">
+                Saved Jobs
+            </a>
+
+            <a href="applied-jobs.html"
+               class="nav-item active">
+                Applications
+            </a>
+
+            <a href="profile.html"
+               class="nav-item">
+                My Profile
+            </a>
+
+            <a href="feedback.html"
+               class="nav-item">
+                Feedback
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <button
+                class="logout-sidebar"
+                onclick="logout()">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+
+        <header class="topbar">
+
+            <h2 class="page-title">
+                My Applications
+            </h2>
+
+
+            <div class="profile-menu">
+
+                <div class="profile-avatar"
+                     id="userAvatar">
+                    G
+                </div>
+
+                <strong id="userName">
+                    User
+                </strong>
+
+            </div>
+
+        </header>
+
+
+        <section class="page-intro">
+
+            <span class="eyebrow">
+                APPLICATION TRACKER
+            </span>
+
+            <h1>
+                Track your applications
+            </h1>
+
+            <p>
+                Keep track of every opportunity you've applied for.
+            </p>
+
+        </section>
+
+
+        <section
+            id="appliedJobsContainer"
+            class="applications-container">
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<script src="js/common.js"></script>
+<script src="js/jobs.js"></script>
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", () => {
+        displayAppliedJobs();
+    });
+
+</script>
+
+</body>
+</html>

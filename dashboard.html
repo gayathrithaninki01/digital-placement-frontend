@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | CareerBridge</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+<div class="app-layout">
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+
+            CAREER<span>BRIDGE</span>
+
+        </div>
+
+
+        <nav>
+
+            <a href="dashboard.html"
+               class="nav-item active">
+
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="jobs.html"
+               class="nav-item">
+
+                <span>Find Jobs</span>
+
+            </a>
+
+
+            <a href="saved-jobs.html"
+               class="nav-item">
+
+                <span>Saved Jobs</span>
+
+            </a>
+
+
+            <a href="applied-jobs.html"
+               class="nav-item">
+
+                <span>Applications</span>
+
+            </a>
+
+
+            <a href="profile.html"
+               class="nav-item">
+
+                <span>My Profile</span>
+
+            </a>
+
+
+            <a href="feedback.html"
+               class="nav-item">
+
+                <span>Feedback</span>
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <button
+                class="logout-sidebar"
+                onclick="logout()">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div>
+
+                <button
+                    class="mobile-menu"
+                    onclick="toggleSidebar()">
+
+                    Menu
+
+                </button>
+
+            </div>
+
+
+            <div class="profile-menu">
+
+                <div class="profile-avatar"
+                     id="userAvatar">
+
+                    G
+
+                </div>
+
+                <div class="profile-info">
+
+                    <strong id="userName">
+                        User
+                    </strong>
+
+                    <small>
+                        Candidate
+                    </small>
+
+                </div>
+
+                <button
+                    class="profile-dropdown-btn"
+                    onclick="toggleProfileMenu()">
+
+                    ▾
+
+                </button>
+
+
+                <div
+                    class="profile-dropdown"
+                    id="profileDropdown">
+
+                    <a href="profile.html">
+                        Profile
+                    </a>
+
+                    <a href="feedback.html">
+                        Give Feedback
+                    </a>
+
+                    <button onclick="logout()">
+                        Logout
+                    </button>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME -->
+
+        <section class="welcome-section">
+
+            <div>
+
+                <span class="eyebrow">
+                    DIGITAL PLACEMENT PORTAL
+                </span>
+
+                <h1>
+                    Welcome back,
+                    <span id="welcomeName">
+                        Candidate
+                    </span>
+                </h1>
+
+                <p>
+                    Explore opportunities, improve your profile,
+                    and take the next step in your career.
+                </p>
+
+            </div>
+
+
+            <a
+                href="jobs.html"
+                class="primary-btn">
+
+                Explore Jobs
+
+            </a>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats-grid">
+
+
+            <div class="stat-card">
+
+                <div>
+
+                    <small>
+                        Available Jobs
+                    </small>
+
+                    <strong id="jobCount">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div>
+
+                    <small>
+                        Applications
+                    </small>
+
+                    <strong id="applicationCount">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div>
+
+                    <small>
+                        Saved Jobs
+                    </small>
+
+                    <strong id="savedCount">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div>
+
+                    <small>
+                        Profile Completion
+                    </small>
+
+                    <strong id="profileCompletion">
+                        0%
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DASHBOARD GRID -->
+
+        <section class="dashboard-grid">
+
+
+            <div class="dashboard-card large-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Recommended Opportunities</h2>
+
+                        <p>
+                            Jobs that may match your profile.
+                        </p>
+
+                    </div>
+
+                    <a href="jobs.html">
+                        View all
+                    </a>
+
+                </div>
+
+
+                <div id="recommendedJobs"
+                     class="job-list">
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Career Advice</h2>
+
+                        <p>
+                            Beginner-friendly guidance
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="advice-list">
+
+                    <div class="advice-item">
+
+                        <strong>
+                            Complete your profile
+                        </strong>
+
+                        <p>
+                            Recruiters are more likely to
+                            notice complete profiles.
+                        </p>
+
+                    </div>
+
+
+                    <div class="advice-item">
+
+                        <strong>
+                            Build practical projects
+                        </strong>
+
+                        <p>
+                            Add projects that demonstrate
+                            your technical skills.
+                        </p>
+
+                    </div>
+
+
+                    <div class="advice-item">
+
+                        <strong>
+                            Prepare for interviews
+                        </strong>
+
+                        <p>
+                            Practice technical and
+                            communication skills regularly.
+                        </p>
+
+                    </div>
+
+
+                    <div class="advice-item">
+
+                        <strong>
+                            Apply strategically
+                        </strong>
+
+                        <p>
+                            Focus on jobs matching your
+                            qualifications and interests.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- QUICK ACTIONS -->
+
+        <section class="dashboard-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Quick Actions</h2>
+
+                    <p>
+                        Manage your placement journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="quick-actions">
+
+                <a href="jobs.html">
+                    Find Jobs
+                </a>
+
+                <a href="profile.html">
+                    Update Profile
+                </a>
+
+                <a href="saved-jobs.html">
+                    Saved Jobs
+                </a>
+
+                <a href="applied-jobs.html">
+                    Applications
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

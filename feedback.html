@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Feedback | CareerBridge</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+<div class="app-layout">
+
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            CAREER<span>BRIDGE</span>
+        </div>
+
+
+        <nav>
+
+            <a href="dashboard.html"
+               class="nav-item">
+                Dashboard
+            </a>
+
+            <a href="jobs.html"
+               class="nav-item">
+                Find Jobs
+            </a>
+
+            <a href="saved-jobs.html"
+               class="nav-item">
+                Saved Jobs
+            </a>
+
+            <a href="applied-jobs.html"
+               class="nav-item">
+                Applications
+            </a>
+
+            <a href="profile.html"
+               class="nav-item">
+                My Profile
+            </a>
+
+            <a href="feedback.html"
+               class="nav-item active">
+                Feedback
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <button
+                class="logout-sidebar"
+                onclick="logout()">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+
+        <header class="topbar">
+
+            <h2 class="page-title">
+                Feedback
+            </h2>
+
+
+            <div class="profile-menu">
+
+                <div class="profile-avatar"
+                     id="userAvatar">
+                    G
+                </div>
+
+                <strong id="userName">
+                    User
+                </strong>
+
+            </div>
+
+        </header>
+
+
+        <section class="feedback-page">
+
+
+            <div class="feedback-intro">
+
+                <span class="eyebrow">
+                    HELP US IMPROVE
+                </span>
+
+                <h1>
+                    Share your experience
+                </h1>
+
+                <p>
+                    Your feedback helps us improve the
+                    digital placement experience for students
+                    and job seekers.
+                </p>
+
+            </div>
+
+
+            <div class="feedback-card">
+
+
+                <form id="feedbackForm">
+
+
+                    <div class="input-group">
+
+                        <label>
+                            How would you rate CareerBridge?
+                        </label>
+
+                        <div class="rating-options">
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="rating"
+                                    value="1"
+                                    required>
+                                1
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="rating"
+                                    value="2">
+                                2
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="rating"
+                                    value="3">
+                                3
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="rating"
+                                    value="4">
+                                4
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="rating"
+                                    value="5">
+                                5
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Feedback Type
+                        </label>
+
+                        <select id="feedbackType">
+
+                            <option>
+                                General Feedback
+                            </option>
+
+                            <option>
+                                Job Search
+                            </option>
+
+                            <option>
+                                Profile
+                            </option>
+
+                            <option>
+                                Application Process
+                            </option>
+
+                            <option>
+                                Technical Issue
+                            </option>
+
+                            <option>
+                                Suggestion
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Your Feedback
+                        </label>
+
+                        <textarea
+                            id="feedbackMessage"
+                            rows="7"
+                            placeholder="Tell us about your experience..."
+                            required></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="primary-btn">
+
+                        Submit Feedback
+
+                    </button>
+
+
+                </form>
+
+
+                <div id="feedbackMessageBox"></div>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<script src="js/common.js"></script>
+<script src="js/feedback.js"></script>
+
+</body>
+</html>
